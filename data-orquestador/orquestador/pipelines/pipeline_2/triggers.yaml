@@ -1,0 +1,7 @@
+triggers:
+  - name: trigger_api_pipeline_2
+    schedule_type: api
+    status: active
+    variables:
+      offset: 0
+      tamano: 10000

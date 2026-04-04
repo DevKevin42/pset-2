@@ -1,0 +1,7 @@
+config:
+  client_id: null
+  client_secret: null
+  redirect_uri: null
+  refresh_token: null
+  start_date: 2023-01-01T00:00:00Z
+source: outreach
